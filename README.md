@@ -18,6 +18,7 @@ Auto Test là app Android dùng cá nhân, hỗ trợ tham gia cộng đồng **
 - Kiểm tra từng app đang dùng trên Google Play và bấm cập nhật nếu có bản mới.
 
 ### 4. Hỗ trợ test hằng ngày
+- **App không hỗ trợ thao tác trên app test.** Bạn phải tự mở và dùng từng app bằng tay.
 - Nút nổi đếm thời gian dùng app, đổi màu và kêu chuông khi đủ 30 giây. Chưa đủ 30 giây thì không chụp được.
 - Bấm nút máy ảnh để chụp màn hình, đóng các app test, chọn đúng ảnh, gửi báo cáo và chuyển sang app kế tiếp.
 - Khi 12 testers hỏi về bản mới, công cụ kiểm tra phiên bản và đính kèm ảnh chứng minh nếu máy đã có bản đó.
